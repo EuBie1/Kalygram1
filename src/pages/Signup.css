@@ -1,0 +1,239 @@
+.signup-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+}
+
+.signup-container {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  padding: 20px;
+}
+
+.signup-panel {
+  background-color: var(--white);
+  border: 1px solid var(--border-primary);
+  text-align: center;
+  padding: 40px 40px 20px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.logo-img {
+  width: 175px;
+  margin-bottom: 20px;
+}
+
+.message {
+  margin: 0 40px 20px;
+}
+
+.message span {
+  text-align: center;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #8e8e8e;
+}
+
+.cta-button {
+  width: 100%;
+  margin-bottom: 12px;
+  height: 35px;
+  background-color: #0095f6;
+  color: var(--white);
+  border: 0;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.cta-button:hover {
+  background-color: #1877f2;
+}
+
+.divisor-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 18px 0;
+}
+
+.line {
+  height: 1px;
+  background-color: var(--border-primary);
+  flex: 1;
+}
+
+.divisor-tag {
+  font-weight: 600;
+  margin: 0 18px;
+  color: #8e8e8e;
+  user-select: none;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.signup-panel form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.signup-panel input[type="text"],
+.signup-panel input[type="password"] {
+  background-color: var(--white);
+  border: 1px solid var(--border-primary);
+  height: 40px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+  padding: 9px 0 7px 8px;
+  font-size: 13px;
+  width: 100%;
+  color: #000000;
+}
+
+.signup-panel input[type="text"]::placeholder,
+.signup-panel input[type="password"]::placeholder {
+  color: rgb(165, 164, 164);
+}
+
+.signup-panel input[type="text"]:focus,
+.signup-panel input[type="password"]:focus {
+  outline: 0;
+  border: 1px solid #a8a8a8;
+}
+
+.signup-panel button[type="submit"] {
+  width: 100%;
+  margin-top: 12px;
+  height: 32px;
+  border: 0;
+  background-color: #0095f6;
+  border-radius: 4px;
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.signup-panel button[type="submit"]:hover:not(:disabled) {
+  background-color: #1877f2;
+}
+
+.signup-panel button[type="submit"]:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: #ed4956;
+  font-size: 13px;
+  margin-top: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+.infobox {
+  background-color: var(--white);
+  height: 60px;
+  border: 1px solid var(--border-primary);
+  margin-bottom: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.infobox p {
+  user-select: none;
+  font-size: 14px;
+}
+
+.infobox a {
+  font-weight: 600;
+  color: #0095f6;
+}
+
+.get-app-panel {
+  text-align: center;
+  font-size: 14px;
+  width: 100%;
+}
+
+.get-app-panel p {
+  margin-bottom: 16px;
+}
+
+.app-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.app-buttons img {
+  height: 40px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px 0;
+  margin-top: auto;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+footer a {
+  color: var(--black);
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.text-small {
+  font-size: 12px;
+  font-weight: 600;
+  color: #8e8e8e;
+  text-transform: uppercase;
+}
+
+@media (max-width: 560px) {
+  .signup-panel {
+    padding: 30px 20px 20px;
+  }
+
+  .message {
+    margin: 0 20px 20px;
+  }
+
+  .signup-panel input[type="text"],
+  .signup-panel input[type="password"],
+  .signup-panel button,
+  .cta-button {
+    width: 100%;
+  }
+}
+
