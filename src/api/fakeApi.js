@@ -5,7 +5,7 @@ const delay = (ms) => new Promise(resolve => setTimeout(resolve, ms))
 
 // Usuários fake
 const fakeUsers = [
-  { id: 1, username: 'Biel', password: 'Ga160805', name: 'Only biel', email: 'gabriel.mouramagsk7@gmail.com@email.com', avatar: 'https://i.pravatar.cc/150?img=1' },
+  { id: 1, username: 'Biel', password: 'Ga160805', name: 'Only biel', email: 'gabriel.mouramagsk7@gmail.com', avatar: 'https://i.pravatar.cc/150?img=1' },
   { id: 2, username: 'maria', password: '123456', name: 'Maria Santos', email: 'maria@email.com', avatar: 'https://i.pravatar.cc/150?img=5' },
   { id: 3, username: 'pedro', password: '123456', name: 'Pedro Costa', email: 'pedro@email.com', avatar: 'https://i.pravatar.cc/150?img=12' },
 ]
